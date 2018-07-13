@@ -24,4 +24,6 @@
 
 * **∩**: **intersection**,
 
+* **×**: **multiply**
+
 * **■**: **terminator**,
