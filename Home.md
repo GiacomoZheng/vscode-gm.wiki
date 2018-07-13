@@ -14,6 +14,6 @@ There is the symbols which is vital:`∀, ∃, ⇒, ⇔, ∈, ⊆, ■, ×`
 
 For the MacOS users and other ones who don't use the `AutoHotKey`, you can download this package and used it in vs code.
 
-The snippets will be helpful.
+[The snippets there](https://github.com/GiacomoZheng/vscode-gm/wiki/snippets-dictionary-in-vscoe) will be helpful.
 
 # dependency
